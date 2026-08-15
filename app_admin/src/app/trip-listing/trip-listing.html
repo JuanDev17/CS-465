@@ -11,10 +11,13 @@
     <div class="col-3">
       <h2>{{ trip.name }}</h2>
 
-      <app-trip-card
+      @if(isLoggedIn()){
+        <app-trip-card
         [trip]="trip"
         class="card-dock">
       </app-trip-card>
+      }
+      
     </div>
   }
 </div>
